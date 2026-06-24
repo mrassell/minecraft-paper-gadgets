@@ -1,0 +1,10 @@
+name: Gadgets
+version: '1.0.0'
+main: com.maheen.gadgets.GadgetsPlugin
+api-version: '1.21'
+author: maheen
+description: A small cosmetic gadget plugin. Right-click an item to leave a particle trail.
+commands:
+  gadget:
+    description: Gives you the Flame Trail gadget.
+    usage: /gadget
